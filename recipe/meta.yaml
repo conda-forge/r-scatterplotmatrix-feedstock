@@ -3,7 +3,7 @@
 
 package:
   name: r-scatterplotmatrix
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 89c71e6a153c4297faa94e103cc9664f4c106cc9dfbba58862948f89814de4c1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
